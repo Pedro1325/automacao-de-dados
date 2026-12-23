@@ -1,0 +1,14 @@
+id_venda;id_produto;categoria;filial;quantidade;preco;data_venda;estoque
+1;1;casa;cumbica;1;10,50;10/01/2026;50
+2;2;casa;guarulhos;3;25,90;11/01/2026;20
+3;3;eletronicos;cumbica;2;199,99;12/01/2026;8
+4;4;Eletrônicos;guarulhos;1;349,00;12/01/2026;5
+5;5;casa;cumbica;4;;13/01/2026;30
+6;6;moda;guarulhos;-2;59,90;14/01/2026;15
+7;7;moda;cumbica;1;89,90;31/02/2026;12
+8;8;casa;guarulhos;2;15,00;15/01/2026;
+9;9; eletronicos ;cumbica;1;120,00;16/01/2026;9
+3;10;moda;cumbica;1;45,00;17/01/2026;14
+11;3;moda;guarulhos;1;199,99;18/01/2026;7
+12;12;casa;cumbica;2;32,00;abc;18
+13;13;moda;guarulhos;1;75,50;19/01/2026;22
